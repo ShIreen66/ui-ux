@@ -1,0 +1,65 @@
+/* @import "bootstrap/dist/css/bootstrap.min.css"; */
+
+:root{
+  --bg: #0b1220; /* main background */
+  --panel: rgba(255,255,255,0.02);
+  --panel-border: rgba(255,255,255,0.06);
+  --muted: rgba(227,233,240,0.6);
+  --accent-from: #6366f1;
+  --accent-to: #b449fc;
+}
+
+/* Global page background + typography */
+html,body{height:100%;}
+body{
+  background: var(--bg);
+  color: #e6eef8;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* dark toggle compatibility */
+body.dark{ background: var(--bg); }
+
+/* subtle glass/panel used across the site */
+.glass-card{
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 14px;
+}
+
+.outline-card{
+  background: transparent;
+  border: 1px solid var(--panel-border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.profile-card{
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.06);
+  overflow: hidden;
+}
+
+.card-media{ border-radius: 12px; overflow:hidden; }
+
+.form-control-dark{
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.06);
+  color: var(--muted);
+}
+.form-control-dark::placeholder{ color: rgba(227,233,240,0.35); }
+
+.btn-gradient{
+  background: linear-gradient(90deg,var(--accent-from),var(--accent-to));
+  color: #fff; border: none;
+}
+
+/* utility */
+.muted-text{ color: var(--muted); }
+.display-title{ font-weight:700; font-size:2.1rem; line-height:1.05; }
+.case-grid .outline-card{ min-height: 12rem; display:flex; flex-direction:column; justify-content:flex-end; }
+
+.object-cover{ object-fit: cover; }
+
+.max-w-7xl{ max-width: 1120px; margin-left:auto; margin-right:auto; }
+
